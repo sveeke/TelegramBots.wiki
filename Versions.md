@@ -30,11 +30,10 @@ All components have their own versioning. So in theory it would be possible that
 | 0.1.1-ALPHA (08-07-2018) | Added text about UpdateCron.sh |
 | 0.1.0-ALPHA (08-07-2018) | Initial version |
 
-
-
 ## TelegramMetricsBot
 | Version | Changes |
 | --- | --- |
+| 0.3.2-ALPHA (08-07-2018) | Fixed wrong variable in Payload_Metrics |
 | 0.3.1-ALPHA (08-07-2018) | Fixed bug in variables |
 | 0.3.0-ALPHA (08-07-2018) | Implemented TelegramBots.conf |
 | 0.2.0-ALPHA (07-07-2018) | Removed TelegramUpdateBot functionality |
