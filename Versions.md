@@ -28,6 +28,11 @@ All components have their own versioning. So in theory it would be possible that
 | --- | --- |
 | 0.1.0-ALPHA (08-07-2018) | Initial version |
 
+## UpdateCron.sh
+| Version | Changes |
+| --- | --- |
+| 0.1.0-ALPHA (08-07-2018) | Initial version |
+
 ## TelegramMetricsBot
 | Version | Changes |
 | --- | --- |
