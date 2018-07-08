@@ -1,6 +1,6 @@
 The version lay-out is `Version x.y.z-LABEL (dd-mm-yyyy)`.
 
-The version number is based on [Semantic Versioning 2.0.0](https://semver.org/):
+The version number is loosely based on [Semantic Versioning 2.0.0](https://semver.org/):
 
 * x: MAJOR versions that break older versions.
 * y: MINOR versions that add functionality (without breaking older versions).
@@ -8,6 +8,33 @@ The version number is based on [Semantic Versioning 2.0.0](https://semver.org/):
 
 The following labels are being used:
 
-* -ALPHA: highly experimental
-* -BETA: more polished and ready to be tested
-* -RELEASE: stable and production ready
+* `-ALPHA`: highly experimental
+* `-BETA`: more polished and ready to be tested
+* `-RELEASE`: stable and production ready
+
+All components have their own versioning. So in theory it would be possible that bots have different major versions. When a ALPHA or BETA version is stable enough, the more stable label can be given. So it's possible to go from 1.0.  
+
+## install_telegrambots.sh
+| Version | Changes |
+| --- | --- |
+
+## TelegramBots.conf
+| Version | Changes |
+| --- | --- |
+| 0.1.0-ALPHA (08-07-2018) | Initial version |
+
+## TelegramMetricsBot
+| Version | Changes |
+| --- | --- |
+
+## TelegramUpdateBot
+| Version | Changes |
+| --- | --- |
+
+## TelegramLoginBot
+| Version | Changes |
+| --- | --- |
+
+## TelegramOutageBot
+| Version | Changes |
+| --- | --- |
