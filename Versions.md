@@ -56,12 +56,13 @@ All components have their own versioning. So in theory it would be possible that
 | Version | Changes |
 | --- | --- |
 
-## UninstallTelegramBots.sh
+## TelegramCronUpdate.sh
 | Version | Changes |
 | --- | --- |
+| 0.2.0-ALPHA (08-07-2018) | Changed to TelegramCronUpdates |
 | 0.1.0-ALPHA (08-07-2018) | Initial version |
 
-## TelegramCronUpdate.sh
+## UninstallTelegramBots.sh
 | Version | Changes |
 | --- | --- |
 | 0.1.0-ALPHA (08-07-2018) | Initial version |
