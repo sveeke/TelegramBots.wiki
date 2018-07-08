@@ -14,7 +14,7 @@ The following labels are being used:
 
 All components have their own versioning. So in theory it would be possible that bots have different major versions. When a ALPHA or BETA version is stable enough, the more stable label can be given. So it's possible to go from 1.0.  
 
-## install_telegrambots.sh
+## InstallTelegramBots.sh
 | Version | Changes |
 | --- | --- |
 | 0.3.1-ALPHA (08-07-2018) | Commented commands for non-existent bots out |
@@ -29,10 +29,7 @@ All components have their own versioning. So in theory it would be possible that
 | 0.1.1-ALPHA (08-07-2018) | Added text about UpdateCron.sh |
 | 0.1.0-ALPHA (08-07-2018) | Initial version |
 
-## UpdateCron.sh
-| Version | Changes |
-| --- | --- |
-| 0.1.0-ALPHA (08-07-2018) | Initial version |
+
 
 ## TelegramMetricsBot
 | Version | Changes |
@@ -58,3 +55,13 @@ All components have their own versioning. So in theory it would be possible that
 ## TelegramOutageBot
 | Version | Changes |
 | --- | --- |
+
+## UninstallTelegramBots.sh
+| Version | Changes |
+| --- | --- |
+| 0.1.0-ALPHA (08-07-2018) | Initial version |
+
+## UpdateCron.sh
+| Version | Changes |
+| --- | --- |
+| 0.1.0-ALPHA (08-07-2018) | Initial version |
