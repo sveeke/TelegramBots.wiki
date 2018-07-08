@@ -17,6 +17,7 @@ All components have their own versioning. So in theory it would be possible that
 ## install_telegrambots.sh
 | Version | Changes |
 | --- | --- |
+| 0.3.1-ALPHA (08-07-2018) | Commented commands for non-existent bots out |
 | 0.3.0-ALPHA (08-07-2018) | Implemented TelegramBots.conf in install script<br> Added TelegramLoginBot and TelegramOutageBot |
 | 0.2.0-ALPHA (07-07-2018) | Added optional dedicated bot tokens and chat id's |
 | 0.1.1-ALPHA (06-07-2018) | Fixed some bugs |
@@ -30,6 +31,7 @@ All components have their own versioning. So in theory it would be possible that
 ## TelegramMetricsBot
 | Version | Changes |
 | --- | --- |
+| 0.3.1-ALPHA (08-07-2018) | Fixed bug in variables |
 | 0.3.0-ALPHA (08-07-2018) | Implemented TelegramBots.conf |
 | 0.2.0-ALPHA (07-07-2018) | Removed TelegramUpdateBot functionality |
 | 0.1.1/3-ALPHA (07-07-2018) | Fixed a lot of bugs |
@@ -38,6 +40,7 @@ All components have their own versioning. So in theory it would be possible that
 ## TelegramUpdateBot
 | Version | Changes |
 | --- | --- |
+| 0.2.1-ALPHA (08-07-2018) | Fixed bug in variables |
 | 0.2.0-ALPHA (08-07-2018) | Implemented TelegramBots.conf |
 | 0.1.1/6-ALPHA (07-07-2018) | Fixed a lot of bugs |
 | 0.1.0-ALPHA (07-07-2018) | Initial version |
