@@ -27,6 +27,7 @@ All components have their own versioning. So in theory it would be possible that
 ## TelegramBots.conf
 | Version | Changes |
 | --- | --- |
+| 0.1.2-ALPHA (08-07-2018) | Changes reference to TelegramCronUpdate |
 | 0.1.1-ALPHA (08-07-2018) | Added text about UpdateCron.sh |
 | 0.1.0-ALPHA (08-07-2018) | Initial version |
 
