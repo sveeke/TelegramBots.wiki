@@ -2,9 +2,9 @@ The version lay-out is `Version x.y.z-LABEL (dd-mm-yyyy)`.
 
 The version number is loosely based on [Semantic Versioning 2.0.0](https://semver.org/):
 
-* x: MAJOR versions that break older versions.
-* y: MINOR versions that add functionality (without breaking older versions).
-* z: PATCH versions that kill bugs (without breaking older versions).
+* x: MAJOR versions that breaks compatibility with older versions.
+* y: MINOR versions that add functionality (without breaking backward compatibility).
+* z: PATCH versions that kill bugs (without breaking backward compatibility).
 
 The following labels are being used:
 
