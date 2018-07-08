@@ -17,6 +17,10 @@ All components have their own versioning. So in theory it would be possible that
 ## install_telegrambots.sh
 | Version | Changes |
 | --- | --- |
+| 0.3.0-ALPHA (08-07-2018) | Implemented TelegramBots.conf in install script |
+| 0.2.0-ALPHA (07-07-2018) | Added optional dedicated bot tokens and chat id's |
+| 0.1.1-ALPHA (06-07-2018) | Fixed some bugs |
+| 0.1.0-ALPHA (06-07-2018) | Initial version |
 
 ## TelegramBots.conf
 | Version | Changes |
